@@ -1,0 +1,114 @@
+.add-report-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.report-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: #16314f;
+  font-family: 'Pacifico', cursive;
+  margin: 0;
+}
+
+.report-title p{
+    margin-bottom: 2px;
+    margin-left: 140px;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: separate;
+  background-color: #F6E0B7;
+  border-radius: 10px;
+  border-spacing: 0;
+  overflow: hidden;
+  margin-left: 100px;
+}
+
+.report-table th,
+.report-table td {
+  border: 1px solid #16314f;
+  padding: 12px 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.report-table th {
+  background-color: #16314f;
+  color: white;
+}
+
+.report-table select {
+  width: 100%;
+  padding: 6px 20px;
+  border-radius: 6px;
+  border: 1px solid #16314f;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #F6E0B7;
+}
+
+.report-table input {
+  width: 100%;
+  padding: 6px 60px;
+  border-radius: 6px;
+  border: 1px solid #16314f;
+  font-size: 14px;
+  box-sizing: border-box;
+  background-color: #F6E0B7;
+}
+
+.submit-btn-container button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background-color: #16314f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  overflow: hidden;
+  text-align: center;
+  margin-left: 310px;
+  position: relative;
+  z-index: 1;
+}
+
+.submit-btn-container button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #f5b947;
+  transition: all 0.3s ease;
+  z-index: -1;
+}
+
+.submit-btn-container button:hover {
+  color: black;
+}
+
+.submit-btn-container button:hover::before {
+  left: 0;
+}
+
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,143 @@
+.view-batches {
+    max-width: 1000px;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 12px;
+  animation: fadeIn 0.8s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.title p {
+  font-size: 28px;
+  font-weight: 800;
+  color: #F6E0B7;
+  margin: 0;
+}
+
+.view-table-container {
+    width: 100%;
+  max-height: 400px;
+  overflow-x: auto;
+  border-radius: 8px;
+  border-radius: 1px solid black;
+  padding: 5px;
+}
+
+.view-batches table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #F6E0B7;
+  border-radius: 8px;
+  min-width: 900px;
+  table-layout: auto;
+}
+
+.view-batches th,
+.view-batches td {
+  border: 1px solid black;
+  padding: 12px 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.view-batches th {
+    background-color: #16314F;
+    color: white;
+    font-weight: 600;
+    min-width: 100px;
+}
+
+.view-batches button{
+    padding: 6px 12px;
+    margin: 2px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.view-batches button::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background-color: #F5B947;
+    transition: all 0.3s ease;
+    z-index: -1;
+}
+
+.view-batches button:hover::before{
+    left: 0;
+}
+
+.view-batches button:first-of-type{
+    background-color: #16314F;
+    color: white;
+}
+
+.view-batches button:first-of-type:hover{
+    color: black;
+}
+
+.view-batches button:last-of-type{
+    background-color: #16314F;
+    color: white;
+}
+
+.view-batches button:last-of-type:hover{
+    color: black;
+}
+
+.act-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.view-batches td button{
+    min-width: 70px;
+}
+
+
+.view-batches input{
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid black;
+    font-size: 13px;
+    width: 100%;
+    background-color: #F6E0B7;
+    box-sizing: border-box;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: #777;
+}
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 0.8s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}

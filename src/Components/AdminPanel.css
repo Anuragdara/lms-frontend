@@ -1,0 +1,166 @@
+.admin-container {
+  display: flex;
+  height: 100vh;
+  background-color:transparent;
+  background-image: url('/public/assets/studentbg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  width: 220px;
+  background-color:transparent;
+  padding: 20px;
+}
+.sidebar h1{
+  font-size: 50px;
+    font-weight: 800;
+    color: #F6E0B7;
+    line-height: 55px;
+    margin: 0;
+    text-align: center;
+}
+buttoncol {
+    display:flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  background-color: #16314F;
+  margin-top: 20px;
+  margin-left: 40px;
+  color: white;
+  font-weight: bold;
+  border: none;
+  width: 150px;       
+  height: 45px;       
+  border-radius: 8px; 
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #F5B947;
+  transition: all 0.3s ease;
+  z-index: -1;
+}
+
+.button:hover {
+  color: #000;
+}
+
+.button:hover::before {
+  left: 0;
+}
+
+.buttonn {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  background-color: #16314F;
+  margin-top: 20px;
+  margin-left: 40px;
+  color: white;
+  font-weight: bold;
+  border: none;
+  width: 150px;       
+  height: 45px;       
+  border-radius: 8px; 
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.buttonn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #F5B947;
+  transition: all 0.3s ease;
+  z-index: -1;
+}
+
+.buttonn:hover {
+  color: #000;
+}
+
+.buttonn:hover::before {
+  left: 0;
+}
+
+.button.active {
+  background-color:#F5B947;
+  color: black;
+  font-weight: bold;
+}
+
+.admin-profile {
+  position: absolute;
+  top: 28px;
+  right: 80px;
+  font-size: 1.0rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-family: 'Pacifico', cursive;
+  color: #16314F;
+}
+.profile-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color:#16314F ;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+.welcome-box .fade-in {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.welcome-box h1 {
+  font-size: 60px;
+    font-weight: 800;
+    color:#16314F;
+    line-height:55px;
+    margin-top: 300px;
+    margin-left:120px;
+    text-align: center;
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

@@ -1,0 +1,106 @@
+.view-material-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px; /* reduced gap between title and table */
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.view-material-title {
+    font-size: 28px;
+    font-weight: 800;
+    color:#F6E0B7;
+}
+
+.view-material-title p {
+    margin: 0; /* remove default paragraph margin */
+    text-align: center;
+    margin-left: 200px;
+}
+
+.view-material-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #F6E0B7;
+    border-radius: 10px;
+    border-spacing: 0;
+    overflow: hidden;
+    margin-left: 100px;
+    margin-bottom: 110px;
+    table-layout: auto;
+}
+
+.view-material-table th,
+.view-material-table td {
+    border: 1px solid #16314f;
+    padding: 12px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.view-material-table th {
+    background-color: #16314f;
+    color: white;
+}
+
+.view-material-table td input,
+.view-material-table td select {
+    width: auto;
+    min-width: 80px;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #16314f;
+    font-size: 13px;
+    box-sizing: border-box;
+    background-color: #F6E0B7;
+}
+
+.view-materials button {
+    padding: 6px 12px;
+    margin: 2px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.view-materials button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background-color: #F5B947;
+    transition: all 0.3s ease;
+    z-index: -1;
+}
+
+.view-materials button:hover::before {
+    left: 0;
+}
+
+.view-materials button.view-doc {
+    background-color: #16314F;
+    color: white;
+}
+
+.view-materials button.view-doc:hover {
+    color: black;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

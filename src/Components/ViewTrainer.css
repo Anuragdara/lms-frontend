@@ -1,0 +1,124 @@
+.view-trainers {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.table-container {
+  max-height: 400px;     /* Lock height so scroll works */
+  overflow-y: auto;      
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.trainer-title {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.trainer-title p {
+  font-size: 28px;
+  font-weight: 800;
+  color: #F6E0B7;
+  margin: 0;
+}
+
+.view-trainers table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #F6E0B7;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.view-trainers th,
+.view-trainers td {
+  padding: 12px 15px;
+  border: 1px solid black;
+  text-align: center;
+  font-size: 14px;
+}
+
+.view-trainers th {
+  background: #16314F;
+  color: white;
+  font-weight: 600;
+}
+
+.view-trainers button {
+  padding: 6px 12px;
+  margin: 2px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.view-trainers button.disabled{
+  cursor:not-allowed;
+}
+
+.view-trainers button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #F5B947;
+  transition: all 0.3s ease;
+  z-index: -1;
+}
+
+.view-trainers button:hover::before {
+  left: 0;
+}
+
+/* Edit button */
+.view-trainers button:first-of-type {
+  background-color: #16314F;
+  color: white;
+}
+
+.view-trainers button:first-of-type:hover {
+  color: black;
+}
+
+/* Delete button */
+.view-trainers button:last-of-type {
+  background-color: #16314F;
+  color: white;
+}
+
+.view-trainers button:last-of-type:hover {
+  color: black;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Save and Cancel buttons (inside edit mode) */
+.view-trainers td button {
+  min-width: 70px;
+}
+
+
+.view-trainers input,
+.view-trainers select {
+  padding: 6px;
+  border: 1px solid black;
+  border-radius: 6px;
+  font-size: 13px;
+  width: auto;
+  background-color: #F6E0B7;
+  box-sizing: border-box;
+}
+
